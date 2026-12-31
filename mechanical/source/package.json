@@ -1,7 +1,7 @@
 {
   "name": "w6-a4-r2-enclosure",
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "CERN-OHL-P-2.0",
   "private": true,
   "type": "module",
   "description": "Generate W6 A4 front, rear and R2 pin guard STL files in millimetres",

@@ -1,6 +1,6 @@
 # W6 · Dual-band Wi-Fi 6 for Flipper Zero
 
-**English** · [简体中文](README.zh-CN.md) · [MIT](LICENSE)
+**English** · [简体中文](README.zh-CN.md)
 
 **A4 carrier PCB　/　ESP32-C5-Zero-M　/　R2 snap-on pin guard**
 
@@ -96,6 +96,6 @@ Two flexible arms clip onto the sides of the enclosure. The pockets in the R2 gu
 
 ## Licence and credits
 
-The original W6 board designs, enclosure files, generator and documentation are available under the [MIT License](LICENSE). Commercial use and resale are allowed. Include the copyright and permission notices when sharing copies or substantial portions. See [licensing history and third-party credits](NOTICE.md).
+The original W6 hardware designs, enclosure generator and documentation are available under [CERN-OHL-P-2.0](LICENSE). You may modify the design, manufacture units and sell them. Retain applicable notices when sharing source, and date and describe any changes you distribute. Give product recipients access to the [applicable notices](NOTICE.md). The design comes without warranty.
 
 W6 is an independent project. The mounted view uses the [Flipper Devices body model](https://github.com/flipperdevices/flipperzero-3d-models). The downloadable 3D models contain only the expansion board and its enclosure parts. See the [Flipper GPIO guide](https://docs.flipper.net/zero/gpio-and-modules) and [Waveshare ESP32-C5-Zero documentation](https://docs.waveshare.com/ESP32-C5-Zero) for interface details.
