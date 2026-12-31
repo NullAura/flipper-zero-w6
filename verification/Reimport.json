@@ -1,0 +1,120 @@
+{
+  "archive": {
+    "title": "W6-A4",
+    "version": "4.1.148",
+    "reimported": true
+  },
+  "reopened": {
+    "title": "W6-A4",
+    "sch": [],
+    "pcb": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1798653114188,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "zoom": true,
+    "rats": {
+      "items": [],
+      "hasMore": false,
+      "total": 0
+    }
+  },
+  "pcbPinNetsMatched": 44,
+  "compared": {
+    "Gerber_TopLayer.GTL": {
+      "primitiveCount": 304,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Gerber_BottomLayer.GBL": {
+      "primitiveCount": 237,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Gerber_TopSilkscreenLayer.GTO": {
+      "primitiveCount": 845,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Gerber_BottomSilkscreenLayer.GBO": {
+      "primitiveCount": 608,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Gerber_TopSolderMaskLayer.GTS": {
+      "primitiveCount": 84,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Gerber_BottomSolderMaskLayer.GBS": {
+      "primitiveCount": 84,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Gerber_BoardOutlineLayer.GKO": {
+      "primitiveCount": 48,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Drill_PTH_Through.DRL": {
+      "primitiveCount": 44,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Drill_NPTH_Through.DRL": {
+      "primitiveCount": 2,
+      "samePrimitives": true,
+      "difference_mm2": 0
+    },
+    "Front": {
+      "minSilkMask_mm": 0.22999999999999865,
+      "minSilkOutline_mm": 0.24320396084248405,
+      "minSilkAnyHole_mm": 0.473936655572605,
+      "silkOverflow_mm2": 0.0,
+      "copperToUnmaskedDrill_mm": 0.32229161302192877
+    },
+    "Back": {
+      "minSilkMask_mm": 0.22999999999999865,
+      "minSilkOutline_mm": 0.29054261186530717,
+      "minSilkAnyHole_mm": 0.6690109258087492,
+      "silkOverflow_mm2": 0.0,
+      "copperToUnmaskedDrill_mm": 0.32229161302192877
+    }
+  }
+}

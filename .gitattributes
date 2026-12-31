@@ -1,0 +1,11 @@
+* text=auto
+*.eprj3 -text
+*.esch2 -text
+*.ecfg -text
+*.epcb2 -text
+*.epro2 binary
+*.zip binary
+*.png binary
+*.glb binary
+*.stl binary
+*.csv -text

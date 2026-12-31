@@ -1,0 +1,9 @@
+﻿位号,器件,品牌,型号,采购代码,单板用量,选购和安装,链接
+U1,双频 Wi-Fi 6 核心板,微雪,ESP32-C5-Zero-M,34598,1,排针版。USB-C 朝左，天线朝右，先在底板正面焊两条排母,https://www.waveshare.net/shop/ESP32-C5-Zero-M.htm
+U1 插座,1×9 直排母,兴飞,PM254V-11-09-H85,C46595974,2,两条，2.54 mm 间距、8.5 mm 高，正面安装,https://item.szlcsc.com/48735255.html
+J1,1×8 弯排针,兴飞,PZ254R-11-08P,C492416,1,2.54 mm 间距，背面焊，长针朝下插入主机，先核对 6 mm 外露段,https://item.szlcsc.com/502972.html
+J2,1×10 弯排针,兴飞,PZ254R-11-10P,C492418,1,2.54 mm 间距，背面焊，长针朝下插入主机，先核对 6 mm 外露段,https://item.szlcsc.com/502974.html
+JP1,1×2 直排针,兴飞,PZ254V-11-02P,C492401,1,正面安装，2.54 mm 间距,https://item.szlcsc.com/502957.html
+JP1 帽,两针短路帽,兴飞,F254D-02-065-PT-B,C2689176,1,2.54 mm，主机供电时盖上,https://item.szlcsc.com/2796121.html
+D1,肖特基二极管,辰达,1N5819,C2474,1,DO-41，脚距 10.16 mm，色环朝右侧 K 方焊盘,https://item.szlcsc.com/2851.html
+R1、R2,1 kΩ 直插电阻,CCO,MF1/4W-1KΩ±1% T,C119324,2,1/4 W，金属膜，脚距 10.16 mm，无正负,https://item.szlcsc.com/120593.html

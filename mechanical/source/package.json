@@ -1,0 +1,13 @@
+{
+  "name": "w6-a4-r2-enclosure",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generate W6 A4 front, rear and R2 pin guard STL files in millimetres",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "manifold-3d": "3.3.2"
+  }
+}

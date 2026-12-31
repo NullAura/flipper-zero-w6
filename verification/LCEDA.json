@@ -1,0 +1,142 @@
+{
+  "board": "eb7dcff9be130ba1",
+  "schematic": "c0630937c1b3badd",
+  "page": "e44eb6a1a8c73a1e",
+  "pcbId": "87083047e7795364",
+  "ok": {
+    "ok": true,
+    "timeout": false,
+    "startTime": 1798653063478,
+    "endTime": 1798653063658
+  },
+  "schPass": true,
+  "schchk": [],
+  "preflight": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1798653064234,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Panel Interference",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  },
+  "pass": true,
+  "details": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1798653065674,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Panel Interference",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  },
+  "rats": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "pins": [
+    [
+      "J1",
+      8
+    ],
+    [
+      "J2",
+      10
+    ],
+    [
+      "U1",
+      18
+    ],
+    [
+      "JP1",
+      2
+    ],
+    [
+      "D1",
+      2
+    ],
+    [
+      "R1",
+      2
+    ],
+    [
+      "R2",
+      2
+    ]
+  ],
+  "poured": 2,
+  "dfm": {
+    "available": false,
+    "reason": "NOT_PRIVATE",
+    "buildType": "unknown"
+  },
+  "saved": true,
+  "pngSize": 1268332,
+  "gerberSize": 57658,
+  "archiveSize": 46610
+}
