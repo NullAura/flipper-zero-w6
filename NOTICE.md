@@ -2,21 +2,17 @@
 
 Copyright © 2026 NullAura and the W6 contributors
 
-**SPDX-License-Identifier** `LicenseRef-MITNC-1.0`
+**SPDX-License-Identifier** `MIT`
 
-## Current source
+## MIT License
 
-The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers the original W6 materials in this revision. These include the circuit and PCB design files, manufacturing files, enclosure designs, generator, original model data, documentation and verification records. The [upstream MITNC-1.0 text](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE) is reproduced with the W6 copyright notice.
+The [MIT License](LICENSE) applies to the original W6 materials, including the A4 circuit and PCB designs, manufacturing files, R2 enclosure designs, generator, original 3D model data, documentation and verification records. It also covers the corresponding original W6 files in the [A4 + R2 release](https://github.com/NullAura/flipper-zero-w6/releases/tag/a4-r2).
 
-- **Scope.** This source-available licence permits commercial use and resale by eligible users. Section 2 excludes Anthropic, its affiliates and other parties defined there. It covers Claude, Claude Code and related systems to the extent they operate for the benefit of Anthropic or its affiliates.
-- **Independent users.** Section 2(c) allows independent licensees to choose tools and services for their own non-Anthropic purposes. That use grants Anthropic and its affiliates no right to retain the work, train on it, evaluate models on it or otherwise use it.
-- **Redistribution.** Include the copyright notice, permission notice and Section 2 with copies or substantial portions. Redistribution, sublicensing and derivative works remain subject to Section 2. The simplest way to include the required text is to keep the complete licence with the files. See Section 3 for the warranty disclaimer.
+You may use, modify, share and sell the covered materials. Include the copyright and permission notices in all copies or substantial portions. The materials are provided without warranty.
 
-## Previously released designs
+## Licence history
 
-The [earlier notice](https://github.com/NullAura/flipper-zero-w6/blob/96f3dca5f01497c7dc253db719b0365a1d82ee62/NOTICE.md) expressly covered the original W6 files in the [A4 + R2 release](https://github.com/NullAura/flipper-zero-w6/releases/tag/a4-r2) under [CERN-OHL-P-2.0](https://github.com/NullAura/flipper-zero-w6/blob/96f3dca5f01497c7dc253db719b0365a1d82ee62/LICENSE). Those grants remain in effect on their original terms. This change does not add restrictions to rights previously granted under that licence. The PCB and enclosure files are unchanged.
-
-[Change history](CHANGES.txt) · [Historical CERN user guide](docs/CERN-OHL-P-v2-guide.pdf)
+This MIT grant stands on its own. Earlier grants, including the [CERN-OHL-P-2.0 grant for A4 + R2](https://github.com/NullAura/flipper-zero-w6/blob/96f3dca5f01497c7dc253db719b0365a1d82ee62/NOTICE.md), remain available on their original terms. See the [change history](CHANGES.txt) for previous revisions.
 
 ## Third-party material
 
@@ -27,10 +23,8 @@ The [earlier notice](https://github.com/NullAura/flipper-zero-w6/blob/96f3dca5f0
 
 ## 中文说明
 
-本修订版中的 W6 原创设计与制造文件、外壳与建模程序、模型数据、文档和检查记录采用 [MIT + NO CLAUDE 许可（MITNC-1.0）](LICENSE)。符合条件的使用者可以商用和转售。
+W6 原创的 A4 电路与 PCB 设计、制造文件、R2 外壳与建模程序、原创三维模型数据、文档和检查记录均采用 [MIT 许可证](LICENSE)。A4 + R2 发布页中的对应原创文件同样适用。
 
-第 2 节排除 Anthropic、其关联方及条款列明的其他主体。Claude、Claude Code 等系统在为 Anthropic 或其关联方利益运行时也在排除范围内。根据第 2(c) 节，独立使用者为自己且与 Anthropic 无关的目的可以自行选择工具或服务。Anthropic 及其关联方不会因此取得留存作品、用于训练或评测等权利。
+你可以使用、修改、分享和销售这些材料。复制全部或实质性部分时，须保留版权声明和许可声明。本项目按现状提供，不作担保。
 
-复制全部或实质性部分时，须附上版权声明、许可声明和第 2 节。再分发、再许可及衍生作品仍受第 2 节约束。免责声明见第 3 节。
-
-[原授权声明](https://github.com/NullAura/flipper-zero-w6/blob/96f3dca5f01497c7dc253db719b0365a1d82ee62/NOTICE.md)已明确将 A4 + R2 的对应原创文件纳入 [CERN-OHL-P-2.0](https://github.com/NullAura/flipper-zero-w6/blob/96f3dca5f01497c7dc253db719b0365a1d82ee62/LICENSE)。此前授予的权利仍按原条款有效。这次没有改变 PCB 和外壳设计。第三方素材、商标、依赖和历史许可指南保留各自的权利与许可。
+本次 MIT 授权独立生效。此前授予的权利，包括 [A4 + R2 的 CERN-OHL-P-2.0 授权](https://github.com/NullAura/flipper-zero-w6/blob/96f3dca5f01497c7dc253db719b0365a1d82ee62/NOTICE.md)，仍按原条款有效。第三方素材、商标和依赖保留各自的权利和许可。

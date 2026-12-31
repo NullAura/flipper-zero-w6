@@ -13,3 +13,8 @@ The PCB layout, circuit, Gerber, STL and GLB files are unchanged.
 Adopted MITNC-1.0 for the current original W6 source materials. Updated
 both READMEs, notices and generator metadata. Prior CERN-OHL-P-2.0
 grants for A4 + R2 remain in effect. No design or build logic changed.
+
+2026-12-31 | NullAura | MIT License
+Adopted the standard MIT License for the original W6 materials, including
+the A4 + R2 files. This grant has no party-specific exclusions. Earlier
+grants remain in effect. No circuit, mechanical or build logic changes.

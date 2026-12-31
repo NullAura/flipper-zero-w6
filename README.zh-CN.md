@@ -1,6 +1,6 @@
 # W6 · Flipper Zero 双频 Wi-Fi 6 扩展板
 
-[English](README.md) · **简体中文** · [MITNC-1.0](LICENSE)
+[English](README.md) · **简体中文** · [MIT](LICENSE)
 
 **A4 双层 PCB　/　ESP32-C5-Zero-M　/　R2 卡扣保护盖**
 
@@ -96,8 +96,6 @@ R2 保护盖用两侧卡臂抱住外壳，底部两排凹槽罩住 8 针和 10 �
 
 ## 许可与致谢
 
-W6 采用 [MIT + NO CLAUDE 许可（MITNC-1.0）](LICENSE)，符合条件的使用者仍可商用。第 2 节排除 Anthropic 及其关联方，也涵盖为其利益运行的 Claude 和 Claude Code。第 2(c) 节允许独立使用者为自己且与 Anthropic 无关的目的自行选择工具。
-
-A4 + R2 原有文件已按 CERN-OHL-P-2.0 发布，此前授予的权利继续有效。详见[授权沿革与第三方声明](NOTICE.md)。
+W6 原创电路板设计、外壳文件、建模程序和文档采用 [MIT 许可证](LICENSE)，允许商用和转售。复制全部或实质性部分时，请保留版权声明和许可声明。详见[授权沿革与第三方声明](NOTICE.md)。
 
 W6 是独立的硬件原型。主机外形参考 [Flipper Devices 官方 3D 模型](https://github.com/flipperdevices/flipperzero-3d-models)，接口参考 [Flipper Zero GPIO](https://docs.flipper.net/zero/gpio-and-modules) 和 [微雪 ESP32-C5-Zero 文档](https://docs.waveshare.com/ESP32-C5-Zero)。仓库中的三维下载文件仅含扩展板及配套结构。
