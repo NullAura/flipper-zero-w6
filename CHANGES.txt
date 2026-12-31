@@ -8,3 +8,8 @@ guard, manufacturing files, 3D previews and design checks.
 Applied CERN-OHL-P-2.0 to the original W6 design materials. Added
 English documentation and retained the Simplified Chinese edition.
 The PCB layout, circuit, Gerber, STL and GLB files are unchanged.
+
+2026-12-31 | NullAura | MIT + NO CLAUDE 1.0
+Adopted MITNC-1.0 for the current original W6 source materials. Updated
+both READMEs, notices and generator metadata. Prior CERN-OHL-P-2.0
+grants for A4 + R2 remain in effect. No design or build logic changed.

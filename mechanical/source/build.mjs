@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2026 NullAura and the W6 contributors
-// SPDX-License-Identifier: CERN-OHL-P-2.0
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 // Provided without warranty. See ../../LICENSE and ../../NOTICE.md.
 // Source: https://github.com/NullAura/flipper-zero-w6
 
