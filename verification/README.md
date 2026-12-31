@@ -1,28 +1,28 @@
-# A4 + R2 · 文件检查与实测范围
+# A4 + R2 · Design checks and pending physical tests
 
-[返回产品页](../README.md) · [装配指南](../docs/assembly.md)
+[Project overview](../README.md) · [Assembly guide](../docs/assembly.md) · [简体中文](README.zh-CN.md)
 
-## 电路
+## Electronics
 
-| 记录 | 检查结果 |
+| Record | Result |
 | --- | --- |
-| [原设计检查](LCEDA.json) | 原理图检查项为空，PCB 规则检查 0 违规，未布线 0 |
-| [原归档重导入](Reimport.json) | 在嘉立创 EDA 专业版重新打开后，双面铜层、丝印、阻焊、外形和两类钻孔共 9 项几何比对一致 |
-| [公开副本格式](format.json) | 工程副本替换了账号标识。对归档内的 EPRU 执行格式检查，共 944 条记录，0 错误、0 警告 |
-| [制造文件几何分析](Gerber.txt) | 板框闭合，44 个金属化孔和 2 个非金属化孔匹配，铜层连接分组 34/34，计算的最小异网铜间距约 0.322 mm |
+| [Original design checks](LCEDA.json) | The schematic check reported no issues. The PCB had zero design-rule violations and zero unrouted connections. |
+| [Original archive reimport](Reimport.json) | After reimport into JLCEDA Pro (嘉立创 EDA 专业版), all nine geometry comparisons matched. These covered copper, silkscreen and solder mask on both sides, the board outline, and the plated and non-plated drill files. |
+| [Public archive format check](format.json) | After replacing account identifiers, the format check on the EPRU file inside the archive reported 944 records, zero errors and zero warnings. |
+| [Manufacturing file geometry](Gerber.txt) | The board outline is closed. All 44 plated holes, 2 non-plated holes and 34 copper connectivity groups matched the design. The calculated minimum clearance between copper on different nets was about 0.322 mm. |
 
-重导入报告来自清理账号信息前的工程。公开副本尚未再次通过桌面端完整导入、导出流程。发布的 Gerber 与原检查文件逐字节相同。这里记录的是设计文件和几何检查，工厂在线 DFM 应以实际上传后返回的结果为准。
+The reimport report covers the project before account identifiers were replaced. The public copy has yet to go through a full import and export in the desktop app. The published Gerber archive is byte-for-byte identical to the one checked. For the manufacturer’s design-for-manufacture assessment, consult the online DFM report generated when you upload the production files.
 
-## 机械结构
+## Enclosure
 
-- [网格报告](mesh.txt)记录三个独立闭合实体。前壳、后壳和保护盖分别有 23,498、3,006 和 31,624 个三角面。
-- [卡扣间隙数据](clearances.json)记录保护盖就位时到壳体、底板和金属针脚的最小距离，分别为 0.31、0.57 和 1.54 mm。
-- 数据中的 `straight.shell` 表明不松开侧臂就沿直线取下会触碰外壳。张开侧臂后的采样路径中没有检测到相交。该检查没有模拟材料应力或疲劳。
-- GLB 和图片供观察布局。元件外形与接口有简化，螺丝省略，生产尺寸请查看 Gerber 与 STL。
+- The [mesh report](mesh.txt) shows three separate closed solids. The front shell has 23,498 triangles, the rear shell 3,006 and the pin guard 31,624.
+- With the guard seated, the [clearance calculations](clearances.json) give minimum gaps of 0.31 mm to the enclosure, 0.57 mm to the PCB and 1.54 mm to the metal pins.
+- The `straight.shell` entries show that the guard catches the shell if pulled straight off with its clips engaged. With the clips spread, the sampled removal path showed no intersections. The calculation did not model material stress or fatigue.
+- The GLB models and renders show the layout. They simplify component and connector shapes and omit screws. Use the Gerber and STL files for manufacturing dimensions.
 
-## 复现打印件
+## Rebuild the printable parts
 
-在仓库根目录运行下列命令。需要 Node.js、npm 和 Bash，建模依赖已锁定。生成结果写入 `mechanical/source/build/`。
+Run the following commands from the repository root using Bash, Node.js and npm. The lockfile pins the modelling dependencies. The script writes the generated files to `mechanical/source/build/`.
 
 ```bash
 cd mechanical/source
@@ -33,10 +33,10 @@ for file in ../stl/*.stl; do
 done
 ```
 
-本版重新生成的三个文件与发布的 STL 逐字节相同。若修改了源码，需重新检查网格、间隙和装配。
+For this revision, all three regenerated files matched the published STLs byte for byte. After changing the source, recheck the meshes, clearances and physical fit.
 
-## 还需要用实物确认
+## Pending physical tests
 
-1. 焊接后的通断、二极管压降、峰值供电和温升。
-2. 串口数据收发、实际固件功能、两个频段的无线性能和天线周边影响。
-3. 主机插座、USB-C 线缆包胶、螺丝、打印公差、保护盖的装卸力和反复使用寿命。
+1. Check continuity after soldering, voltage drop across the diode, power delivery at peak load and temperature rise.
+2. Test UART in both directions, firmware behaviour, wireless performance on each band and the effect of nearby parts on the antenna.
+3. Check the fit of the Flipper sockets, the moulded USB-C cable plugs and the screws. Measure print tolerances, the force needed to fit and remove the guard, and clip life over repeated cycles.

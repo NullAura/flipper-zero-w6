@@ -1,0 +1,10 @@
+W6 - Design and distribution history
+
+2026-12-31 | NullAura | A4 + R2
+Initial public release of the A4 carrier, R2 enclosure, snap-on pin
+guard, manufacturing files, 3D previews and design checks.
+
+2026-12-31 | NullAura | Licensing and documentation
+Applied CERN-OHL-P-2.0 to the original W6 design materials. Added
+English documentation and retained the Simplified Chinese edition.
+The PCB layout, circuit, Gerber, STL and GLB files are unchanged.

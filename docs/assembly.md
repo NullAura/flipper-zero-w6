@@ -1,51 +1,51 @@
-# W6 · A4 + R2 装配指南
+# W6 · A4 + R2 assembly guide
 
-[返回产品页](../README.md) · [电路图](images/schematic.png) · [单套 BOM](../hardware/BOM.csv) · [焊盘表](../hardware/Pins.csv)
+[Project overview](../README.md) · [Schematic](images/schematic.png) · [Bill of materials for one board](../hardware/BOM.csv) · [Pad map](../hardware/Pins.csv) · [简体中文](assembly.zh-CN.md)
 
-这份指南按设计尺寸编写。第一套请先试装，再决定是否批量制作。装配时保持扩展板与主机分离，拔掉两边的 USB 线。
+This guide uses the design dimensions. Test-fit one set before making a batch. During assembly, keep the expansion board detached from the Flipper Zero and unplug both USB cables.
 
-## 准备一套
+## Parts for one unit
 
-| 部件 | 数量 | 核对重点 |
+| Part | Quantity | What to check |
 | --- | ---: | --- |
-| [A4 底板](../hardware/manufacturing/W6_A4_LC_Gerber.zip) | 1 | 67.34 × 35.16 mm，双层 FR-4，板厚 1.2 mm，1 oz，黑油白字 |
-| [微雪 ESP32-C5-Zero-M](https://www.waveshare.net/shop/ESP32-C5-Zero-M.htm) | 1 | 型号末尾带 M，已焊排针，商品编号 34598 |
-| [底板小料](../hardware/LCSC.csv) | 1 份 | 两条 1×9 排母、1×8 和 1×10 弯排针各一条、1×2 排针和跳线帽、1N5819、两只 1 kΩ 电阻 |
-| [打印件](../mechanical/W6-A4-R2-STL.zip) | 3 | 前壳、后壳、R2 保护盖各一件。按 mm 导入并保持 100% 比例 |
-| [M2 × 8 盘头机螺钉](https://item.szlcsc.com/mro/51850938.html) | 2 | 参考 C49350505。先实测头径、头高和螺孔，再决定攻丝与装配 |
+| [A4 carrier PCB](../hardware/manufacturing/W6_A4_LC_Gerber.zip) | 1 | 67.34 × 35.16 mm, two-layer FR-4, 1.2 mm thick, 1 oz copper, black solder mask and white silkscreen |
+| [Waveshare ESP32-C5-Zero-M](https://www.waveshare.net/shop/ESP32-C5-Zero-M.htm) | 1 | The M version comes with headers soldered in place. SKU 34598 |
+| [Carrier components](../hardware/LCSC.csv) | 1 set | Two 1×9 sockets, one 1×8 and one 1×10 right-angle pin header, a 1×2 header with a jumper cap, a 1N5819 diode and two 1 kΩ resistors |
+| [Printed parts](../mechanical/W6-A4-R2-STL.zip) | 3 | One front shell, one rear shell and one R2 pin guard. Import in millimetres at 100% scale |
+| [M2 × 8 mm pan-head machine screws](https://item.szlcsc.com/mro/51850938.html) | 2 | Reference part C49350505. Measure the head diameter, head height and printed holes before tapping or assembly |
 
-**先核对高度。** 两条 1×9 排母的塑胶座高为 8.5 mm。排母高度和板厚决定了核心板 USB-C 能否对准壳体开口。更换型号或改用 1.6 mm 板厚都需要复核。
+**Check the socket height first.** Each 1×9 socket has an 8.5 mm plastic body. Socket height and PCB thickness determine whether the module’s USB-C port lines up with the opening. Check alignment again if you change the sockets or use a 1.6 mm PCB.
 
-## 1 · 确认方向再焊
+## 1 · Check orientation before soldering
 
-| 朝向自己的一面 | 翻过来的一面 |
+| Front · component side | Back · Flipper connector side |
 | --- | --- |
-| ![正面丝印和 5V 标记](images/pcb-top.png) | ![背面的 8 针和 10 针接口](images/pcb-bottom.png) |
+| ![Front silkscreen and 5 V marking](images/pcb-top.png) | ![Rear 8-pin and 10-pin connectors](images/pcb-bottom.png) |
 
-1. 正面能看到 W6 字样和 U1 轮廓。先焊 R1、R2 和 D1。两只电阻无极性，D1 色环朝右，与 **K 方焊盘** 对齐。
-2. 在正面焊 JP1 和两条 1×9 排母。先固定一脚，校正排母垂直度和间距，再焊其余脚。暂时取下跳线帽。
-3. 在背面焊 J1 和 J2。按 8P、10P 丝印辨认，长针沿板面伸出下沿，插入主机顶部。核对外露插接段约 6 mm，两排长针应平行。不要用通电的主机做焊接夹具。
-4. 检查短路、焊桥、虚焊和过长的引脚。用万用表逐条对照[网络表](../hardware/Pins.csv)，核对电源与地之间无短路、D1 方向正确、两路串口各串入 1 kΩ。
-5. 核心板的 USB-C 朝左、天线朝右。先确认 5 V 对准 U1 左下方的方焊盘，再将两排针同时压入排母。检查两端有无错位一格。
+1. Find the W6 label and the U1 outline on the front. Solder R1, R2 and D1 first. The resistors can face either way. The band on D1 goes on the right, next to the **square pad marked K**.
+2. Fit JP1 and both 1×9 sockets on the front. Tack one pin on each socket, check that the sockets are upright and correctly spaced, then solder the remaining pins. Leave the jumper cap off for now.
+3. Fit J1 and J2 on the back, matching the 8P and 10P markings. The long pins should run parallel to the board and extend past its lower edge into the top of the Flipper. Check that both rows are parallel and that about 6 mm of each pin is exposed for insertion. Never use a powered Flipper as a soldering jig.
+4. Inspect the joints for solder bridges, poor connections and excess lead length. With a multimeter, check each connection against the [pad map](../hardware/Pins.csv). Check for shorts between power and ground, verify D1 polarity and confirm that each UART signal passes through a 1 kΩ resistor.
+5. Orient the module with USB-C on the left and the antenna on the right. Align its 5 V pin with the square pad at the lower left of U1. Press both rows into the sockets evenly. Check both ends for a one-pin offset.
 
-## 2 · 外壳试装
+## 2 · Test-fit the enclosure
 
-<p align="center"><img width="450" src="images/exploded.png" alt="凹刻前壳、核心板、底板、后壳的装配顺序"></p>
+<p align="center"><img width="450" src="images/exploded.png" alt="Exploded view of the engraved front shell, module, carrier PCB and rear shell"></p>
 
-- 前后壳组合的设计外廓约 72.05 × 37.38 × 25.04 mm，保护盖单件约 76.25 × 29.84 × 20.60 mm。卡扣要反复挠曲，打印时应关注材料韧性与收缩量。
-- 清理支撑残留和毛刺，空壳合拢后检查接缝。凹刻面可先试色，等颜料干透再安装电路。卡臂和配合面不要堆漆。
-- 装入电路后先不拧螺丝。检查 USB-C 开口、跳线帽、排针根部和焊脚与后壳的距离。确认壳体能自然合拢，避免靠拧紧螺丝强行压合。
-- 后壳螺钉头沉孔设计直径 4.14 mm、深 1.57 mm。参考螺钉头高上限 1.50 mm，仅留约 0.07 mm，打印偏差可能使螺钉头凸出。
-- 前壳螺柱留的是 **直径 1.70 mm 的无螺纹盲孔**。使用 M2 × 0.4 机螺钉前，先取出电路、量孔并确认材料适合攻丝，控制攻丝深度，清除碎屑。两颗螺钉从后壳交替轻拧，遇阻即停。ST2 × 8 自攻方案尚未试装，避免在同一孔内交替使用两类螺丝。
+- The assembled front and rear shells measure approximately 72.05 × 37.38 × 25.04 mm in the model. The separate pin guard measures about 76.25 × 29.84 × 20.60 mm. The clips flex repeatedly, so consider material toughness and shrinkage when printing.
+- Remove support material and burrs. Close the empty shells and check the seam. If you paint the recessed artwork, test the colour first and let the paint dry fully before fitting the electronics. Keep paint off the clip arms and mating surfaces.
+- Install the electronics and leave the screws out. Check USB-C alignment and clearance around the jumper cap, header bases and soldered leads, especially near the rear shell. The shells should close easily. Never pull them together by tightening the screws.
+- The rear shell has screw-head recesses 4.14 mm in diameter and 1.57 mm deep. The reference screw head can be up to 1.50 mm tall, leaving just 0.07 mm of nominal clearance. Print tolerances may leave the heads protruding.
+- The front shell has **unthreaded blind holes 1.70 mm in diameter**. Before tapping for M2 × 0.4 mm threads, remove the electronics, measure the holes and confirm that the material can be tapped. Limit the tap depth and clear away debris before reassembly. Insert both screws from the rear and tighten them gently, alternating between them. Stop if you feel resistance. The ST2 × 8 mm self-tapping alternative has yet to be tried. Avoid switching between the two screw types in the same hole.
 
-## 3 · 使用与收纳
+## 3 · Connect and store the board
 
-![保护盖内侧的两组针槽和侧臂](images/guard-detail.png)
+![Two rows of pin recesses and the side clips inside the guard](images/guard-detail.png)
 
-**装到主机前**，轻轻张开保护盖两侧的卡臂，沿排针方向取下保护盖。核对 Flipper Zero 顶部 1 脚与 18 脚的位置，确认两组排针同时对准后再直插。图中主机按裸机建模，带硅胶套时需另行试装。
+**To attach the board**, gently spread the guard’s side clips and slide it off along the pins. Locate pins 1 and 18 on the top of the Flipper. Align both headers before pushing straight down. The render shows a bare Flipper. If you use a silicone case, check the fit separately.
 
-**主机供电时**，先在断电状态装上 JP1 跳线帽，再按[主机 GPIO 文档](https://docs.flipper.net/zero/gpio-and-modules)启用 5 V。确认主机输出能力、D1 后的实际电压和核心板峰值电流，再进行无线负载测试。R1、R2 只串在信号线上，串口应使用 3.3 V 逻辑。
+**To power the board from the Flipper**, fit the JP1 jumper cap with power off. Then enable 5 V as described in the [Flipper GPIO guide](https://docs.flipper.net/zero/gpio-and-modules). Before testing under wireless load, check the Flipper’s output capacity, the voltage after D1 and the module’s peak current draw. R1 and R2 are series resistors on the signal lines. Use 3.3 V logic for UART.
 
-**接核心板 USB-C 时**，先关闭主机 GPIO 供电并拔下整块扩展板。JP1 只断开 5 V，无法断开 UART。装机图里的线缆连接的是主机右侧 USB-C。
+**Before connecting USB-C to the module**, turn off GPIO power and unplug the entire expansion board from the Flipper. Removing JP1 disconnects only the 5 V supply. UART remains connected. The cable in the assembly render goes to the Flipper’s own USB-C port on the right.
 
-**收纳时**，将盖内两组针槽对准长针，轻轻张开卡臂，沿针脚方向推入，再松开卡臂。模型显示，卡臂闭合时直接硬拉会碰到外壳。若卡住，检查打印公差和表面残留，避免压弯排针。
+**For storage**, align both rows of recesses with the pins. Gently spread the clips, slide the guard along the pins and release the clips. The model shows that the clips catch on the shell if you pull the guard straight off while they are engaged. If the guard binds, stop to avoid bending the pins. Check the printed dimensions and look for leftover material.
